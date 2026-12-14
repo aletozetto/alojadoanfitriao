@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>aLoja do Anfitrião | Automação, Mentoria e Gestão para Anfitriões</title>
-  <meta name="description" content="Automação de IA, mentoria estratégica e gestão de OTAs para anfitriões profissionais. Construído por anfitriões, para anfitriões." />
+  <title>aLoja do Anfitrião | IA, Reserva Direta e Gestão para Pousadas e Anfitriões</title>
+  <meta name="description" content="Atendimento com IA, presença no Google, reserva direta, mentoria e gestão de OTAs para pousadas e anfitriões. Feito por quem teve pousada por 14 anos." />
   <link rel="icon" href="/img/favicon.ico" />
   <link rel="canonical" href="https://alojadoanfitriao.com.br/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
-  <meta property="og:title" content="aLoja do Anfitrião | Automação, Mentoria e Gestão para Anfitriões" />
+  <meta property="og:title" content="aLoja do Anfitrião | IA, Reserva Direta e Gestão para Pousadas e Anfitriões" />
   <meta property="og:description" content="Você não contrata um software. Você recebe sua própria Anfitr.IA." />
   <meta property="og:image" content="https://alojadoanfitriao.com.br/img/og-image.png" />
   <meta property="og:url" content="https://alojadoanfitriao.com.br/" />
@@ -35,6 +35,45 @@
     .animate-fade-in-up{animation:fadeInUp .8s ease-out forwards}
     @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://alojadoanfitriao.com.br/#empresa",
+        "name": "aLoja do Anfitrião",
+        "legalName": "aLoja do Anfitrião Soluções em Hospitalidade e Turismo Ltda",
+        "url": "https://alojadoanfitriao.com.br/",
+        "logo": "https://alojadoanfitriao.com.br/img/aloja-anfitriao-logo.png",
+        "image": "https://alojadoanfitriao.com.br/img/og-image.png",
+        "description": "Atendimento com IA, presença no Google, reserva direta, mentoria e gestão de OTAs para pousadas e anfitriões. Fundada por quem operou pousada e casas de temporada em Maresias por 14 anos.",
+        "telephone": "+55-12-99163-8478",
+        "address": { "@type": "PostalAddress", "addressLocality": "São Sebastião", "addressRegion": "SP", "addressCountry": "BR" },
+        "areaServed": { "@type": "Country", "name": "Brasil" },
+        "knowsAbout": ["Reserva direta", "Google Perfil da Empresa para pousadas", "Atendimento automatizado com inteligência artificial", "Gestão de OTAs", "Airbnb", "Booking.com", "Aluguel por temporada", "Pousadas"],
+        "founder": [
+          { "@type": "Person", "name": "Ivete Tozetto" },
+          { "@type": "Person", "name": "Alexandre Tozetto", "sameAs": ["https://www.linkedin.com/in/aletozetto/"] }
+        ],
+        "sameAs": [
+          "https://share.google/7Wy6IX37S20AuocW4",
+          "https://www.instagram.com/alojadoanfitriao",
+          "https://www.facebook.com/alojadoanfitriao",
+          "https://www.youtube.com/@alojadoanfitriao"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://alojadoanfitriao.com.br/#site",
+        "url": "https://alojadoanfitriao.com.br/",
+        "name": "aLoja do Anfitrião",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://alojadoanfitriao.com.br/#empresa" }
+      }
+    ]
+  }
+  </script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-TY6H203JJW"></script>
   <script>
@@ -90,14 +129,14 @@
     <!-- HERO -->
     <section class="relative text-white min-h-[88vh] flex items-center">
       <div class="absolute inset-0 z-0">
-        <img src="/img/alojamento-luxo-temporada-brasil.jpg" alt="Alojamento de temporada de alto padrão à beira-mar no Brasil" class="w-full h-full object-cover" />
+        <img src="/img/alojamento-luxo-temporada-brasil.jpg" alt="Hospedagem de temporada de alto padrão à beira-mar no Brasil" class="w-full h-full object-cover" />
         <div class="absolute inset-0 bg-navy/75"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/40 to-transparent"></div>
       </div>
       <div class="relative z-10 max-w-5xl mx-auto px-6 py-24 text-center">
         <img src="/img/aloja-anfitriao-simbolo.png" alt="aLoja do Anfitrião" class="h-24 md:h-28 w-auto object-contain mx-auto mb-8 animate-fade-in-up" />
         <h1 class="font-headline text-4xl md:text-6xl leading-[1.12] mb-8 animate-fade-in-up" style="animation-delay:.1s;opacity:0">
-          Seu alojamento de temporada,<br class="hidden md:block" />
+          Sua hospedagem de temporada,<br class="hidden md:block" />
           <span class="text-gold">profissional de ponta a ponta.</span><br class="hidden md:block" />
           Sem depender de você o tempo todo.
         </h1>
@@ -142,7 +181,7 @@
           <!-- Mentoria -->
           <a href="/mentoria" class="group bg-white rounded overflow-hidden border border-surface-dim hover:border-gold transition flex flex-col">
             <div class="aspect-[16/10] overflow-hidden">
-              <img src="/img/consultoria-gestao-alojamentos-temporada.jpg" alt="Consultoria e mentoria estratégica para gestão de alojamentos" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <img src="/img/consultoria-gestao-alojamentos-temporada.jpg" alt="Consultoria e mentoria estratégica para gestão de hospedagens" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
             </div>
             <div class="p-7 flex flex-col flex-1">
               <p class="text-gold-ink text-xs font-semibold tracking-widest uppercase mb-2">Mentoria</p>
@@ -154,7 +193,7 @@
           <!-- Gestão OTAs -->
           <a href="/gestao-otas" class="group bg-white rounded overflow-hidden border border-surface-dim hover:border-gold transition flex flex-col">
             <div class="aspect-[16/10] overflow-hidden">
-              <img src="/img/gestao-otas-alojamentos-dashboard.jpg" alt="Gestão de OTAs e administração de alojamentos por resultado" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <img src="/img/gestao-otas-alojamentos-dashboard.jpg" alt="Gestão de OTAs e administração de hospedagens por resultado" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
             </div>
             <div class="p-7 flex flex-col flex-1">
               <p class="text-gold-ink text-xs font-semibold tracking-widest uppercase mb-2">Gestão de OTAs</p>
